@@ -41,8 +41,8 @@ The plan was locally sealed before collection; it was not publicly preregistered
 From the repository root:
 
 ```bash
-python -m pip install -r test_robustesse_prompt/requirements.txt
-python -B test_robustesse_prompt/analysis/reproduce.py
+python -m pip install -r prompt_wording_robustness/requirements.txt
+python -B prompt_wording_robustness/analysis/reproduce.py
 ```
 
 No provider calls or credentials are needed. The command verifies published file hashes, assignment coverage, the exact 289+11 recovery, and reruns the unchanged archived scorer and inference script in a temporary directory. It compares all 72 contrasts, condition rates, technical quality, individual scores and scenario influence diagnostics against the archived final results. Reference files remain unchanged.
