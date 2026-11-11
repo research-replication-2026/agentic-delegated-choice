@@ -1,0 +1,51 @@
+{
+  "status": "PREPARED_NOT_SUBMITTED",
+  "authorization": "NOT_GRANTED",
+  "total_requests": 1800,
+  "paid_pilots": 0,
+  "retries": 0,
+  "proposed_approval_budget_usd": 5,
+  "tax_included": false,
+  "preconditions": [
+    "explicit user approval",
+    "seal verification",
+    "both exact Models GET checks pass",
+    "approved remaining budget sufficient"
+  ],
+  "openai": {
+    "credential_variable": "OPENAI_API_KEY",
+    "upload_endpoint": "https://api.openai.com/v1/files",
+    "upload_purpose": "batch",
+    "batch_endpoint": "https://api.openai.com/v1/batches",
+    "endpoint": "/v1/responses",
+    "completion_window": "24h"
+  },
+  "anthropic": {
+    "credential_variable": "ANTHROPIC_API_KEY",
+    "batch_endpoint": "https://api.anthropic.com/v1/messages/batches",
+    "anthropic_version": "2026-10-21"
+  },
+  "waves": [
+    {
+      "wave": 1,
+      "gpt_file": "requests/gpt_wave_01.jsonl",
+      "claude_file": "requests/claude_wave_01.json",
+      "requests_per_provider": 300,
+      "wait_for_both_providers_before_next_wave": true
+    },
+    {
+      "wave": 2,
+      "gpt_file": "requests/gpt_wave_02.jsonl",
+      "claude_file": "requests/claude_wave_02.json",
+      "requests_per_provider": 300,
+      "wait_for_both_providers_before_next_wave": true
+    },
+    {
+      "wave": 3,
+      "gpt_file": "requests/gpt_wave_03.jsonl",
+      "claude_file": "requests/claude_wave_03.json",
+      "requests_per_provider": 300,
+      "wait_for_both_providers_before_next_wave": true
+    }
+  ]
+}

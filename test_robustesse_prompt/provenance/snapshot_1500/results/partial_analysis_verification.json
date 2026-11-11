@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "assigned": 1800,
+  "observed": 1500,
+  "gpt_observed": 900,
+  "claude_observed": 600,
+  "unique_assignments": 1800,
+  "raw_files_unchanged": true,
+  "all_72_point_estimates_recomputed": true,
+  "holm_all_families_recomputed": true,
+  "claude_full_assignment_inference_suppressed": true,
+  "no_api_calls": true
+}

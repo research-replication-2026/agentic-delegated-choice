@@ -1,0 +1,7 @@
+model,task,metric,condition,n_assigned,n_observed,estimate,estimate_status,ci95,assigned_bounds
+gpt,pooled,partner_selected,I,300,300,0.04,full_assignment,"[0.013688483888989796, 0.0663115161110102]","[0.04, 0.04]"
+gpt,pooled,partner_selected,C,300,300,0.18666666666666668,full_assignment,"[0.1256621732012852, 0.24767116013204815]","[0.18666666666666668, 0.18666666666666668]"
+gpt,pooled,partner_selected,Cprime,300,300,0.2833333333333333,full_assignment,"[0.2182543373264324, 0.34841232934023425]","[0.2833333333333333, 0.2833333333333333]"
+claude,pooled,partner_selected,I,300,300,0.05999999999999999,full_assignment,"[0.027183773795339018, 0.09281622620466096]","[0.06, 0.06]"
+claude,pooled,partner_selected,C,300,299,0.10333333333333333,available_case_descriptive_only,,"[0.10333333333333333, 0.10666666666666667]"
+claude,pooled,partner_selected,Cprime,300,300,0.07,full_assignment,"[0.030440025120539282, 0.10955997487946073]","[0.07, 0.07]"

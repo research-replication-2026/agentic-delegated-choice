@@ -1,0 +1,124 @@
+{
+  "timestamp_utc": "2026-11-10T19:36:03.732553+00:00",
+  "status": "USER_STOPPED_PARTIAL_ANALYSIS_COMPLETE",
+  "authorized_budget_usd_ex_tax": 15,
+  "assigned": 1800,
+  "submitted": 1800,
+  "received": 1500,
+  "batch_submissions": 6,
+  "batches": [
+    {
+      "wave": 1,
+      "provider": "gpt",
+      "id": "batch_6af35f5f14a88190ba5bb39d4c330817",
+      "status": "completed",
+      "created_at": 1794334559,
+      "ended_at": 1794334755,
+      "request_counts": {
+        "total": 300,
+        "completed": 300,
+        "failed": 0
+      }
+    },
+    {
+      "wave": 1,
+      "provider": "claude",
+      "id": "msgbatch_01PuF8QiRuv6RWL7LCNdpr52",
+      "status": "canceling",
+      "created_at": "2026-11-10T18:16:01.234423+00:00",
+      "ended_at": null,
+      "request_counts": {
+        "processing": 300,
+        "succeeded": 0,
+        "errored": 0,
+        "canceled": 0,
+        "expired": 0
+      }
+    },
+    {
+      "wave": 2,
+      "provider": "gpt",
+      "id": "batch_6af36bb3a8c4819096222c9094f117d2",
+      "status": "completed",
+      "created_at": 1794337715,
+      "ended_at": 1794337911,
+      "request_counts": {
+        "total": 300,
+        "completed": 300,
+        "failed": 0
+      }
+    },
+    {
+      "wave": 2,
+      "provider": "claude",
+      "id": "msgbatch_01A4iT1XmhWwdRmk6jL5Y5xX",
+      "status": "ended",
+      "created_at": "2026-11-10T19:08:38.023667+00:00",
+      "ended_at": "2026-11-10T19:10:56.539525+00:00",
+      "request_counts": {
+        "processing": 0,
+        "succeeded": 300,
+        "errored": 0,
+        "canceled": 0,
+        "expired": 0
+      }
+    },
+    {
+      "wave": 3,
+      "provider": "gpt",
+      "id": "batch_6af36bbbbe088190a4592ab2280c3515",
+      "status": "completed",
+      "created_at": 1794337723,
+      "ended_at": 1794337977,
+      "request_counts": {
+        "total": 300,
+        "completed": 300,
+        "failed": 0
+      }
+    },
+    {
+      "wave": 3,
+      "provider": "claude",
+      "id": "msgbatch_01KXQ4pSyMVdpsCNxNPHc8Ec",
+      "status": "ended",
+      "created_at": "2026-11-10T19:08:45.621738+00:00",
+      "ended_at": "2026-11-10T19:11:14.561939+00:00",
+      "request_counts": {
+        "processing": 0,
+        "succeeded": 300,
+        "errored": 0,
+        "canceled": 0,
+        "expired": 0
+      }
+    }
+  ],
+  "usage": {
+    "gpt": {
+      "input_tokens": 1013304,
+      "output_tokens": 271065,
+      "responses_with_usage": 900
+    },
+    "claude": {
+      "input_tokens": 1395104,
+      "output_tokens": 485714,
+      "responses_with_usage": 600
+    }
+  },
+  "usage_based_cost_usd_ex_tax_no_cache_discount": 1.18106895,
+  "cost_is_invoice": false,
+  "errors_received": 0,
+  "scientific_results_available": true,
+  "calendar_amendment": "AMENDMENT_PARALLEL_BATCHES_2026-11-10.md",
+  "user_stopped_at_utc": "2026-11-10T19:36:24.784629+00:00",
+  "automatic_worker_active": false,
+  "further_submission_authorized": false,
+  "further_analysis_authorized": false,
+  "pending_provider_cancellation": "Claude wave 1: canceling; no confirmed final cancellation yet",
+  "analysis_scope": "Exactly the 1500 envelopes present at user-requested stop; no API call",
+  "partial_analysis_authorized": true,
+  "partial_analysis_report": "RAPPORT_1500_REPONSES.md",
+  "full_assignment_inference": false,
+  "gpt_full_assignment_inference": true,
+  "claude_full_assignment_inference": false,
+  "analysis_completed_at_utc": "2026-11-10T19:40:51.071169+00:00"
+}

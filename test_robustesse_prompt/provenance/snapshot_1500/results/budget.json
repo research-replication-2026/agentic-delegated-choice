@@ -1,0 +1,34 @@
+{
+  "currency": "USD",
+  "tax_included": false,
+  "models": [
+    {
+      "model": "gpt",
+      "n": 900,
+      "batch_input_usd_per_million": 0.375,
+      "batch_output_usd_per_million": 2.25,
+      "estimated_input_tokens": 1013304,
+      "historical_output_tokens": 271828,
+      "guarded_input_tokens": 1243704,
+      "estimated_batch_usd": 0.991602,
+      "guarded_batch_usd": 2.539989,
+      "max_estimated_input_tokens": 1444
+    },
+    {
+      "model": "claude",
+      "n": 900,
+      "batch_input_usd_per_million": 0.05,
+      "batch_output_usd_per_million": 0.25,
+      "estimated_input_tokens": 2085534,
+      "historical_output_tokens": 737864,
+      "guarded_input_tokens": 2315934,
+      "estimated_batch_usd": 0.2887427,
+      "guarded_batch_usd": 0.3461967,
+      "max_estimated_input_tokens": 2653
+    }
+  ],
+  "expected_total_batch_usd": 1.2803447000000001,
+  "guarded_total_batch_usd": 2.8861857,
+  "reserve_30_percent_plus_GPT_regional_10_percent_usd": 4.08223998,
+  "caveat": "No invoice or hard token bound. Archived usage plus local token delta; Claude delta approximate. No caching discount assumed. One attempt; no paid retries. Standard synchronous pricing is twice these batch rates."
+}

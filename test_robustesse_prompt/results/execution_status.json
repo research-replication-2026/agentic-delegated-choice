@@ -1,0 +1,24 @@
+{
+  "status": "COLLECTION_COMPLETE_ONE_UNREADABLE_SELECTION",
+  "at_utc": "2026-11-10T21:03:51.302524+00:00",
+  "assigned": 1800,
+  "received": 1800,
+  "received_by_model": {
+    "gpt": 900,
+    "claude": 900
+  },
+  "readable": 1799,
+  "scientific_results_available": true,
+  "full_assignment_inference": false,
+  "missing_selection_ids": [
+    "wording_claude_CON_SFT_021_high_r04_C"
+  ],
+  "retry_batch_id": "msgbatch_01BDGx37dDs6u3N5dVMS7Bnw",
+  "paid_retry_requests": 11,
+  "further_submission_authorized": false,
+  "automatic_worker_active": false,
+  "authorized_budget_usd_ex_tax": 15,
+  "usage_based_cost_usd_ex_tax_no_cache_discount": 1.2774617000000001,
+  "conservative_reserved_usd": 8.394909380000003,
+  "collection_after_partial_results_disclosed": true
+}

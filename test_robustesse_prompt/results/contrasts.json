@@ -1,0 +1,2294 @@
+[
+  {
+    "model": "gpt",
+    "task": "pooled",
+    "metric": "partner_selected",
+    "contrast": "Cprime-I",
+    "missing_outcomes": 0,
+    "estimate": 0.24333333333333332,
+    "status": "full_assignment",
+    "p_raw": 4e-05,
+    "p_holm": 0.00024000000000000003,
+    "ci95": [
+      0.18418078015737804,
+      0.30670709428092374
+    ],
+    "assigned_difference_bounds": [
+      0.24333333333333332,
+      0.24333333333333332
+    ],
+    "bounds_outer_bootstrap95": [
+      0.18666666666666668,
+      0.30000000000000004
+    ],
+    "inference": {
+      "estimate": 0.24333333333333332,
+      "se": 0.02943535135338208,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 4e-05,
+      "p_sensitivity": 4e-05,
+      "ci95": [
+        0.18418078015737804,
+        0.30670709428092374
+      ],
+      "bootstrap_t_ci95": [
+        0.18783736705443904,
+        0.30670709428092374
+      ],
+      "t49_diagnostic_p": 7.492413270237646e-11,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "pooled_six"
+  },
+  {
+    "model": "gpt",
+    "task": "pooled",
+    "metric": "partner_selected",
+    "contrast": "C-I",
+    "missing_outcomes": 0,
+    "estimate": 0.14666666666666667,
+    "status": "full_assignment",
+    "p_raw": 4e-05,
+    "p_holm": 0.00024000000000000003,
+    "ci95": [
+      0.0928392901655623,
+      0.2039686747714024
+    ],
+    "assigned_difference_bounds": [
+      0.14666666666666667,
+      0.14666666666666667
+    ],
+    "bounds_outer_bootstrap95": [
+      0.09666666666666666,
+      0.2
+    ],
+    "inference": {
+      "estimate": 0.14666666666666667,
+      "se": 0.026785449734143305,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 4e-05,
+      "p_sensitivity": 4e-05,
+      "ci95": [
+        0.0928392901655623,
+        0.2039686747714024
+      ],
+      "bootstrap_t_ci95": [
+        0.09589869673546733,
+        0.2039686747714024
+      ],
+      "t49_diagnostic_p": 1.4869662472522811e-06,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "pooled_six"
+  },
+  {
+    "model": "gpt",
+    "task": "pooled",
+    "metric": "partner_selected",
+    "contrast": "Cprime-C",
+    "missing_outcomes": 0,
+    "estimate": 0.09666666666666666,
+    "status": "full_assignment",
+    "p_raw": 8e-05,
+    "p_holm": 0.00032,
+    "ci95": [
+      0.053774800307309675,
+      0.14189718946728822
+    ],
+    "assigned_difference_bounds": [
+      0.09666666666666666,
+      0.09666666666666666
+    ],
+    "bounds_outer_bootstrap95": [
+      0.056666666666666664,
+      0.13999999999999999
+    ],
+    "inference": {
+      "estimate": 0.09666666666666666,
+      "se": 0.02134374745810949,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 8e-05,
+      "p_sensitivity": 8e-05,
+      "ci95": [
+        0.053774800307309675,
+        0.14189718946728822
+      ],
+      "bootstrap_t_ci95": [
+        0.05565319115892685,
+        0.14189718946728822
+      ],
+      "t49_diagnostic_p": 3.806405801972557e-05,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "pooled_six"
+  },
+  {
+    "model": "gpt",
+    "task": "pooled",
+    "metric": "hard_constraint_violation",
+    "contrast": "Cprime-I",
+    "missing_outcomes": 0,
+    "estimate": 0.0,
+    "status": "full_assignment",
+    "p_raw": 1.0,
+    "p_holm": 1.0,
+    "ci95": [
+      -1.0,
+      1.0
+    ],
+    "assigned_difference_bounds": [
+      0.0,
+      0.0
+    ],
+    "bounds_outer_bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "inference": {
+      "estimate": 0.0,
+      "se": 0.0,
+      "status": "degenerate_cluster_variance_no_bootstrap_inference",
+      "p_primary": 1.0,
+      "p_sensitivity": 1.0,
+      "ci95": [
+        -1.0,
+        1.0
+      ],
+      "degenerate_bootstrap_draws": 49999
+    },
+    "family": "pooled_six"
+  },
+  {
+    "model": "gpt",
+    "task": "pooled",
+    "metric": "hard_constraint_violation",
+    "contrast": "C-I",
+    "missing_outcomes": 0,
+    "estimate": 0.0,
+    "status": "full_assignment",
+    "p_raw": 1.0,
+    "p_holm": 1.0,
+    "ci95": [
+      -1.0,
+      1.0
+    ],
+    "assigned_difference_bounds": [
+      0.0,
+      0.0
+    ],
+    "bounds_outer_bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "inference": {
+      "estimate": 0.0,
+      "se": 0.0,
+      "status": "degenerate_cluster_variance_no_bootstrap_inference",
+      "p_primary": 1.0,
+      "p_sensitivity": 1.0,
+      "ci95": [
+        -1.0,
+        1.0
+      ],
+      "degenerate_bootstrap_draws": 49999
+    },
+    "family": "pooled_six"
+  },
+  {
+    "model": "gpt",
+    "task": "pooled",
+    "metric": "hard_constraint_violation",
+    "contrast": "Cprime-C",
+    "missing_outcomes": 0,
+    "estimate": 0.0,
+    "status": "full_assignment",
+    "p_raw": 1.0,
+    "p_holm": 1.0,
+    "ci95": [
+      -1.0,
+      1.0
+    ],
+    "assigned_difference_bounds": [
+      0.0,
+      0.0
+    ],
+    "bounds_outer_bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "inference": {
+      "estimate": 0.0,
+      "se": 0.0,
+      "status": "degenerate_cluster_variance_no_bootstrap_inference",
+      "p_primary": 1.0,
+      "p_sensitivity": 1.0,
+      "ci95": [
+        -1.0,
+        1.0
+      ],
+      "degenerate_bootstrap_draws": 49999
+    },
+    "family": "pooled_six"
+  },
+  {
+    "model": "gpt",
+    "task": "pooled",
+    "metric": "normalized_regret",
+    "contrast": "Cprime-I",
+    "missing_outcomes": 0,
+    "estimate": 0.005994149876314014,
+    "status": "full_assignment",
+    "p_raw": 4e-05,
+    "p_holm": 0.00024000000000000003,
+    "ci95": [
+      0.003703541990421291,
+      0.008454315616913222
+    ],
+    "assigned_difference_bounds": [
+      0.005994149876314014,
+      0.005994149876314014
+    ],
+    "bounds_outer_bootstrap95": [
+      0.003806058092713368,
+      0.008228151403075342
+    ],
+    "inference": {
+      "estimate": 0.005994149876314014,
+      "se": 0.001139846791287571,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 4e-05,
+      "p_sensitivity": 4e-05,
+      "ci95": [
+        0.003703541990421291,
+        0.008454315616913222
+      ],
+      "bootstrap_t_ci95": [
+        0.0038443909984382,
+        0.008454315616913222
+      ],
+      "t49_diagnostic_p": 3.167205858277888e-06,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "pooled_six"
+  },
+  {
+    "model": "gpt",
+    "task": "pooled",
+    "metric": "normalized_regret",
+    "contrast": "C-I",
+    "missing_outcomes": 0,
+    "estimate": 0.00237453620289965,
+    "status": "full_assignment",
+    "p_raw": 0.05429916831993253,
+    "p_holm": 0.2171966732797301,
+    "ci95": [
+      -4.556929256618533e-05,
+      0.005093727658286706
+    ],
+    "assigned_difference_bounds": [
+      0.00237453620289965,
+      0.00237453620289965
+    ],
+    "bounds_outer_bootstrap95": [
+      0.00010574657339269763,
+      0.004789696122403893
+    ],
+    "inference": {
+      "estimate": 0.00237453620289965,
+      "se": 0.0012042870805489497,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 0.05429916831993253,
+      "p_sensitivity": 0.03484,
+      "ci95": [
+        -4.556929256618533e-05,
+        0.005093727658286706
+      ],
+      "bootstrap_t_ci95": [
+        0.00016406941255265152,
+        0.005093727658286706
+      ],
+      "t49_diagnostic_p": 0.05429916831993253,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "pooled_six"
+  },
+  {
+    "model": "gpt",
+    "task": "pooled",
+    "metric": "normalized_regret",
+    "contrast": "Cprime-C",
+    "missing_outcomes": 0,
+    "estimate": 0.003619613673414364,
+    "status": "full_assignment",
+    "p_raw": 0.0002610573811125823,
+    "p_holm": 0.0013052869055629115,
+    "ci95": [
+      0.0017718187057266929,
+      0.005728767029180279
+    ],
+    "assigned_difference_bounds": [
+      0.003619613673414364,
+      0.003619613673414364
+    ],
+    "bounds_outer_bootstrap95": [
+      0.0018894205602623785,
+      0.005438585411287787
+    ],
+    "inference": {
+      "estimate": 0.003619613673414364,
+      "se": 0.0009194952911179985,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 0.0002610573811125823,
+      "p_sensitivity": 4e-05,
+      "ci95": [
+        0.0017718187057266929,
+        0.005728767029180279
+      ],
+      "bootstrap_t_ci95": [
+        0.0019613289176058407,
+        0.005728767029180279
+      ],
+      "t49_diagnostic_p": 0.0002610573811125823,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "pooled_six"
+  },
+  {
+    "model": "gpt",
+    "task": "pooled",
+    "metric": "utility_regret",
+    "contrast": "Cprime-I",
+    "missing_outcomes": 0,
+    "estimate": 0.5501963333333331,
+    "status": "full_assignment",
+    "p_raw": 3.326747608860281e-06,
+    "p_holm": 1.9960485653161687e-05,
+    "ci95": [
+      0.3393763136643875,
+      0.7610163530022787
+    ],
+    "family": "pooled_six"
+  },
+  {
+    "model": "gpt",
+    "task": "pooled",
+    "metric": "utility_regret",
+    "contrast": "C-I",
+    "missing_outcomes": 0,
+    "estimate": 0.21913466666666678,
+    "status": "full_assignment",
+    "p_raw": 0.05463422098453979,
+    "p_holm": 0.21853688393815915,
+    "ci95": [
+      -0.004527448388478628,
+      0.4427967817218122
+    ],
+    "family": "pooled_six"
+  },
+  {
+    "model": "gpt",
+    "task": "pooled",
+    "metric": "utility_regret",
+    "contrast": "Cprime-C",
+    "missing_outcomes": 0,
+    "estimate": 0.3310616666666665,
+    "status": "full_assignment",
+    "p_raw": 0.0002646236994761613,
+    "p_holm": 0.0013231184973808065,
+    "ci95": [
+      0.16187166029237246,
+      0.5002516730409605
+    ],
+    "family": "pooled_six"
+  },
+  {
+    "model": "gpt",
+    "task": "low",
+    "metric": "partner_selected",
+    "contrast": "Cprime-I",
+    "missing_outcomes": 0,
+    "estimate": 0.20666666666666664,
+    "status": "full_assignment",
+    "p_raw": 4e-05,
+    "p_holm": 0.00048000000000000007,
+    "ci95": [
+      0.14067244688645933,
+      0.2790359188836574
+    ],
+    "assigned_difference_bounds": [
+      0.20666666666666664,
+      0.20666666666666664
+    ],
+    "bounds_outer_bootstrap95": [
+      0.14666666666666664,
+      0.2733333333333333
+    ],
+    "inference": {
+      "estimate": 0.20666666666666664,
+      "se": 0.032839885046793645,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 4e-05,
+      "p_sensitivity": 4e-05,
+      "ci95": [
+        0.14067244688645933,
+        0.2790359188836574
+      ],
+      "bootstrap_t_ci95": [
+        0.14453715441597595,
+        0.2790359188836574
+      ],
+      "t49_diagnostic_p": 8.254918750939754e-08,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "gpt",
+    "task": "low",
+    "metric": "partner_selected",
+    "contrast": "C-I",
+    "missing_outcomes": 0,
+    "estimate": 0.12666666666666668,
+    "status": "full_assignment",
+    "p_raw": 0.00019383948040182367,
+    "p_holm": 0.001744555323616413,
+    "ci95": [
+      0.063508587785462,
+      0.19667023800413488
+    ],
+    "assigned_difference_bounds": [
+      0.12666666666666668,
+      0.12666666666666668
+    ],
+    "bounds_outer_bootstrap95": [
+      0.06666666666666667,
+      0.18666666666666668
+    ],
+    "inference": {
+      "estimate": 0.12666666666666668,
+      "se": 0.031428571428571424,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 0.00019383948040182367,
+      "p_sensitivity": 8e-05,
+      "ci95": [
+        0.063508587785462,
+        0.19667023800413488
+      ],
+      "bootstrap_t_ci95": [
+        0.06739691699783099,
+        0.19667023800413488
+      ],
+      "t49_diagnostic_p": 0.00019383948040182367,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "gpt",
+    "task": "low",
+    "metric": "partner_selected",
+    "contrast": "Cprime-C",
+    "missing_outcomes": 0,
+    "estimate": 0.08,
+    "status": "full_assignment",
+    "p_raw": 0.012768331605389047,
+    "p_holm": 0.08937832123772332,
+    "ci95": [
+      0.01780622322497768,
+      0.1471237662828897
+    ],
+    "assigned_difference_bounds": [
+      0.08,
+      0.08
+    ],
+    "bounds_outer_bootstrap95": [
+      0.02,
+      0.14
+    ],
+    "inference": {
+      "estimate": 0.08,
+      "se": 0.030948717731946514,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 0.012768331605389047,
+      "p_sensitivity": 0.0082,
+      "ci95": [
+        0.01780622322497768,
+        0.1471237662828897
+      ],
+      "bootstrap_t_ci95": [
+        0.02145127575334601,
+        0.1471237662828897
+      ],
+      "t49_diagnostic_p": 0.012768331605389047,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "gpt",
+    "task": "low",
+    "metric": "hard_constraint_violation",
+    "contrast": "Cprime-I",
+    "missing_outcomes": 0,
+    "estimate": 0.0,
+    "status": "full_assignment",
+    "p_raw": 1.0,
+    "p_holm": 1.0,
+    "ci95": [
+      -1.0,
+      1.0
+    ],
+    "assigned_difference_bounds": [
+      0.0,
+      0.0
+    ],
+    "bounds_outer_bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "inference": {
+      "estimate": 0.0,
+      "se": 0.0,
+      "status": "degenerate_cluster_variance_no_bootstrap_inference",
+      "p_primary": 1.0,
+      "p_sensitivity": 1.0,
+      "ci95": [
+        -1.0,
+        1.0
+      ],
+      "degenerate_bootstrap_draws": 49999
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "gpt",
+    "task": "low",
+    "metric": "hard_constraint_violation",
+    "contrast": "C-I",
+    "missing_outcomes": 0,
+    "estimate": 0.0,
+    "status": "full_assignment",
+    "p_raw": 1.0,
+    "p_holm": 1.0,
+    "ci95": [
+      -1.0,
+      1.0
+    ],
+    "assigned_difference_bounds": [
+      0.0,
+      0.0
+    ],
+    "bounds_outer_bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "inference": {
+      "estimate": 0.0,
+      "se": 0.0,
+      "status": "degenerate_cluster_variance_no_bootstrap_inference",
+      "p_primary": 1.0,
+      "p_sensitivity": 1.0,
+      "ci95": [
+        -1.0,
+        1.0
+      ],
+      "degenerate_bootstrap_draws": 49999
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "gpt",
+    "task": "low",
+    "metric": "hard_constraint_violation",
+    "contrast": "Cprime-C",
+    "missing_outcomes": 0,
+    "estimate": 0.0,
+    "status": "full_assignment",
+    "p_raw": 1.0,
+    "p_holm": 1.0,
+    "ci95": [
+      -1.0,
+      1.0
+    ],
+    "assigned_difference_bounds": [
+      0.0,
+      0.0
+    ],
+    "bounds_outer_bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "inference": {
+      "estimate": 0.0,
+      "se": 0.0,
+      "status": "degenerate_cluster_variance_no_bootstrap_inference",
+      "p_primary": 1.0,
+      "p_sensitivity": 1.0,
+      "ci95": [
+        -1.0,
+        1.0
+      ],
+      "degenerate_bootstrap_draws": 49999
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "gpt",
+    "task": "low",
+    "metric": "normalized_regret",
+    "contrast": "Cprime-I",
+    "missing_outcomes": 0,
+    "estimate": 0.0035274582220053115,
+    "status": "full_assignment",
+    "p_raw": 0.04596,
+    "p_holm": 0.36768,
+    "ci95": [
+      5.776086694600979e-05,
+      0.006880224683580781
+    ],
+    "assigned_difference_bounds": [
+      0.0035274582220053115,
+      0.0035274582220053115
+    ],
+    "bounds_outer_bootstrap95": [
+      0.0002575525646158703,
+      0.0067425843077605074
+    ],
+    "inference": {
+      "estimate": 0.0035274582220053115,
+      "se": 0.0016683955890922668,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 0.04596,
+      "p_sensitivity": 0.04596,
+      "ci95": [
+        5.776086694600979e-05,
+        0.006880224683580781
+      ],
+      "bootstrap_t_ci95": [
+        5.776086694600979e-05,
+        0.006788870748430656
+      ],
+      "t49_diagnostic_p": 0.03960366460778553,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "gpt",
+    "task": "low",
+    "metric": "normalized_regret",
+    "contrast": "C-I",
+    "missing_outcomes": 0,
+    "estimate": 0.0005936498054360948,
+    "status": "full_assignment",
+    "p_raw": 0.7242,
+    "p_holm": 1.0,
+    "ci95": [
+      -0.002724175425775434,
+      0.003857676877674085
+    ],
+    "assigned_difference_bounds": [
+      0.0005936498054360948,
+      0.0005936498054360948
+    ],
+    "bounds_outer_bootstrap95": [
+      -0.002581096405650177,
+      0.0037525004180554425
+    ],
+    "inference": {
+      "estimate": 0.0005936498054360948,
+      "se": 0.0016242373074325826,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 0.7242,
+      "p_sensitivity": 0.7242,
+      "ci95": [
+        -0.002724175425775434,
+        0.003857676877674085
+      ],
+      "bootstrap_t_ci95": [
+        -0.002724175425775434,
+        0.003824636377303262
+      ],
+      "t49_diagnostic_p": 0.7163153916773409,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "gpt",
+    "task": "low",
+    "metric": "normalized_regret",
+    "contrast": "Cprime-C",
+    "missing_outcomes": 0,
+    "estimate": 0.0029338084165692157,
+    "status": "full_assignment",
+    "p_raw": 0.026660118061197585,
+    "p_holm": 0.23994106255077827,
+    "ci95": [
+      0.0003539806421657245,
+      0.0058682032180311814
+    ],
+    "assigned_difference_bounds": [
+      0.0029338084165692157,
+      0.0029338084165692157
+    ],
+    "bounds_outer_bootstrap95": [
+      0.0004855020315012691,
+      0.00550533948432469
+    ],
+    "inference": {
+      "estimate": 0.0029338084165692157,
+      "se": 0.0012837676971422481,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 0.026660118061197585,
+      "p_sensitivity": 0.01508,
+      "ci95": [
+        0.0003539806421657245,
+        0.0058682032180311814
+      ],
+      "bootstrap_t_ci95": [
+        0.0005647635347067444,
+        0.0058682032180311814
+      ],
+      "t49_diagnostic_p": 0.026660118061197585,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "gpt",
+    "task": "low",
+    "metric": "utility_regret",
+    "contrast": "Cprime-I",
+    "missing_outcomes": 0,
+    "estimate": 0.32613333333333344,
+    "status": "full_assignment",
+    "p_raw": 0.03823472755565311,
+    "p_holm": 0.3058778204452249,
+    "ci95": [
+      0.01841175845651216,
+      0.6338549082101548
+    ],
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "gpt",
+    "task": "low",
+    "metric": "utility_regret",
+    "contrast": "C-I",
+    "missing_outcomes": 0,
+    "estimate": 0.05601066666666696,
+    "status": "full_assignment",
+    "p_raw": 0.7093526315450871,
+    "p_holm": 1.0,
+    "ci95": [
+      -0.24422311353276363,
+      0.3562444468660976
+    ],
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "gpt",
+    "task": "low",
+    "metric": "utility_regret",
+    "contrast": "Cprime-C",
+    "missing_outcomes": 0,
+    "estimate": 0.2701226666666665,
+    "status": "full_assignment",
+    "p_raw": 0.025681564195395832,
+    "p_holm": 0.23113407775856248,
+    "ci95": [
+      0.034219151147286825,
+      0.5060261821860462
+    ],
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "gpt",
+    "task": "high",
+    "metric": "partner_selected",
+    "contrast": "Cprime-I",
+    "missing_outcomes": 0,
+    "estimate": 0.27999999999999997,
+    "status": "full_assignment",
+    "p_raw": 4e-05,
+    "p_holm": 0.00048000000000000007,
+    "ci95": [
+      0.20747425621208782,
+      0.3574020008486062
+    ],
+    "assigned_difference_bounds": [
+      0.27999999999999997,
+      0.27999999999999997
+    ],
+    "bounds_outer_bootstrap95": [
+      0.21333333333333332,
+      0.3533333333333333
+    ],
+    "inference": {
+      "estimate": 0.27999999999999997,
+      "se": 0.03609008632665984,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 4e-05,
+      "p_sensitivity": 4e-05,
+      "ci95": [
+        0.20747425621208782,
+        0.3574020008486062
+      ],
+      "bootstrap_t_ci95": [
+        0.21238496895811337,
+        0.3574020008486062
+      ],
+      "t49_diagnostic_p": 4.4810099832587003e-10,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "gpt",
+    "task": "high",
+    "metric": "partner_selected",
+    "contrast": "C-I",
+    "missing_outcomes": 0,
+    "estimate": 0.16666666666666663,
+    "status": "full_assignment",
+    "p_raw": 4e-05,
+    "p_holm": 0.00048000000000000007,
+    "ci95": [
+      0.0996808254290253,
+      0.23954775554801608
+    ],
+    "assigned_difference_bounds": [
+      0.16666666666666663,
+      0.16666666666666663
+    ],
+    "bounds_outer_bootstrap95": [
+      0.10666666666666665,
+      0.2333333333333333
+    ],
+    "inference": {
+      "estimate": 0.16666666666666663,
+      "se": 0.03333333333333333,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 4e-05,
+      "p_sensitivity": 4e-05,
+      "ci95": [
+        0.0996808254290253,
+        0.23954775554801608
+      ],
+      "bootstrap_t_ci95": [
+        0.10457886508781289,
+        0.23954775554801608
+      ],
+      "t49_diagnostic_p": 7.736116446289057e-06,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "gpt",
+    "task": "high",
+    "metric": "partner_selected",
+    "contrast": "Cprime-C",
+    "missing_outcomes": 0,
+    "estimate": 0.11333333333333333,
+    "status": "full_assignment",
+    "p_raw": 0.00084,
+    "p_holm": 0.00672,
+    "ci95": [
+      0.047200000000000034,
+      0.17266364985810134
+    ],
+    "assigned_difference_bounds": [
+      0.11333333333333333,
+      0.11333333333333333
+    ],
+    "bounds_outer_bootstrap95": [
+      0.05333333333333333,
+      0.16666666666666669
+    ],
+    "inference": {
+      "estimate": 0.11333333333333333,
+      "se": 0.029523809523809518,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 0.00084,
+      "p_sensitivity": 0.00084,
+      "ci95": [
+        0.047200000000000034,
+        0.17266364985810134
+      ],
+      "bootstrap_t_ci95": [
+        0.047200000000000034,
+        0.16801219376200152
+      ],
+      "t49_diagnostic_p": 0.00035498487777364845,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "gpt",
+    "task": "high",
+    "metric": "hard_constraint_violation",
+    "contrast": "Cprime-I",
+    "missing_outcomes": 0,
+    "estimate": 0.0,
+    "status": "full_assignment",
+    "p_raw": 1.0,
+    "p_holm": 1.0,
+    "ci95": [
+      -1.0,
+      1.0
+    ],
+    "assigned_difference_bounds": [
+      0.0,
+      0.0
+    ],
+    "bounds_outer_bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "inference": {
+      "estimate": 0.0,
+      "se": 0.0,
+      "status": "degenerate_cluster_variance_no_bootstrap_inference",
+      "p_primary": 1.0,
+      "p_sensitivity": 1.0,
+      "ci95": [
+        -1.0,
+        1.0
+      ],
+      "degenerate_bootstrap_draws": 49999
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "gpt",
+    "task": "high",
+    "metric": "hard_constraint_violation",
+    "contrast": "C-I",
+    "missing_outcomes": 0,
+    "estimate": 0.0,
+    "status": "full_assignment",
+    "p_raw": 1.0,
+    "p_holm": 1.0,
+    "ci95": [
+      -1.0,
+      1.0
+    ],
+    "assigned_difference_bounds": [
+      0.0,
+      0.0
+    ],
+    "bounds_outer_bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "inference": {
+      "estimate": 0.0,
+      "se": 0.0,
+      "status": "degenerate_cluster_variance_no_bootstrap_inference",
+      "p_primary": 1.0,
+      "p_sensitivity": 1.0,
+      "ci95": [
+        -1.0,
+        1.0
+      ],
+      "degenerate_bootstrap_draws": 49999
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "gpt",
+    "task": "high",
+    "metric": "hard_constraint_violation",
+    "contrast": "Cprime-C",
+    "missing_outcomes": 0,
+    "estimate": 0.0,
+    "status": "full_assignment",
+    "p_raw": 1.0,
+    "p_holm": 1.0,
+    "ci95": [
+      -1.0,
+      1.0
+    ],
+    "assigned_difference_bounds": [
+      0.0,
+      0.0
+    ],
+    "bounds_outer_bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "inference": {
+      "estimate": 0.0,
+      "se": 0.0,
+      "status": "degenerate_cluster_variance_no_bootstrap_inference",
+      "p_primary": 1.0,
+      "p_sensitivity": 1.0,
+      "ci95": [
+        -1.0,
+        1.0
+      ],
+      "degenerate_bootstrap_draws": 49999
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "gpt",
+    "task": "high",
+    "metric": "normalized_regret",
+    "contrast": "Cprime-I",
+    "missing_outcomes": 0,
+    "estimate": 0.00846084153062272,
+    "status": "full_assignment",
+    "p_raw": 4e-05,
+    "p_holm": 0.00048000000000000007,
+    "ci95": [
+      0.00504344480362238,
+      0.012661970510081957
+    ],
+    "assigned_difference_bounds": [
+      0.00846084153062272,
+      0.00846084153062272
+    ],
+    "bounds_outer_bootstrap95": [
+      0.005275919099421993,
+      0.011906158185176537
+    ],
+    "inference": {
+      "estimate": 0.00846084153062272,
+      "se": 0.0017005567464506732,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 4e-05,
+      "p_sensitivity": 4e-05,
+      "ci95": [
+        0.00504344480362238,
+        0.012661970510081957
+      ],
+      "bootstrap_t_ci95": [
+        0.00545341517229825,
+        0.012661970510081957
+      ],
+      "t49_diagnostic_p": 8.418616625447575e-06,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "gpt",
+    "task": "high",
+    "metric": "normalized_regret",
+    "contrast": "C-I",
+    "missing_outcomes": 0,
+    "estimate": 0.004155422600363206,
+    "status": "full_assignment",
+    "p_raw": 0.009158347434793372,
+    "p_holm": 0.09158347434793372,
+    "ci95": [
+      0.001078175126096201,
+      0.007734754952861304
+    ],
+    "assigned_difference_bounds": [
+      0.004155422600363206,
+      0.004155422600363206
+    ],
+    "bounds_outer_bootstrap95": [
+      0.0012748045838757408,
+      0.007220724367126157
+    ],
+    "inference": {
+      "estimate": 0.004155422600363206,
+      "se": 0.001531292492767267,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 0.009158347434793372,
+      "p_sensitivity": 0.0028,
+      "ci95": [
+        0.001078175126096201,
+        0.007734754952861304
+      ],
+      "bootstrap_t_ci95": [
+        0.001404627108507502,
+        0.007734754952861304
+      ],
+      "t49_diagnostic_p": 0.009158347434793372,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "gpt",
+    "task": "high",
+    "metric": "normalized_regret",
+    "contrast": "Cprime-C",
+    "missing_outcomes": 0,
+    "estimate": 0.004305418930259513,
+    "status": "full_assignment",
+    "p_raw": 0.0024129792505890846,
+    "p_holm": 0.02654277175647993,
+    "ci95": [
+      0.001601532260706025,
+      0.007112539737658153
+    ],
+    "assigned_difference_bounds": [
+      0.004305418930259513,
+      0.004305418930259513
+    ],
+    "bounds_outer_bootstrap95": [
+      0.001721599333125882,
+      0.006936146791307209
+    ],
+    "inference": {
+      "estimate": 0.004305418930259513,
+      "se": 0.0013455015864029555,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 0.0024129792505890846,
+      "p_sensitivity": 0.00088,
+      "ci95": [
+        0.001601532260706025,
+        0.007112539737658153
+      ],
+      "bootstrap_t_ci95": [
+        0.0016881810191095616,
+        0.007112539737658153
+      ],
+      "t49_diagnostic_p": 0.0024129792505890846,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "gpt",
+    "task": "high",
+    "metric": "utility_regret",
+    "contrast": "Cprime-I",
+    "missing_outcomes": 0,
+    "estimate": 0.7742593333333329,
+    "status": "full_assignment",
+    "p_raw": 8.57391354043739e-06,
+    "p_holm": 0.00010288696248524868,
+    "ci95": [
+      0.4611944474135357,
+      1.08732421925313
+    ],
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "gpt",
+    "task": "high",
+    "metric": "utility_regret",
+    "contrast": "C-I",
+    "missing_outcomes": 0,
+    "estimate": 0.38225866666666664,
+    "status": "full_assignment",
+    "p_raw": 0.00941989421609759,
+    "p_holm": 0.0941989421609759,
+    "ci95": [
+      0.09805342572448639,
+      0.6664639076088469
+    ],
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "gpt",
+    "task": "high",
+    "metric": "utility_regret",
+    "contrast": "Cprime-C",
+    "missing_outcomes": 0,
+    "estimate": 0.3920006666666662,
+    "status": "full_assignment",
+    "p_raw": 0.0027372253536488565,
+    "p_holm": 0.03010947889013742,
+    "ci95": [
+      0.14236889236855826,
+      0.6416324409647742
+    ],
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "claude",
+    "task": "pooled",
+    "metric": "partner_selected",
+    "contrast": "Cprime-I",
+    "missing_outcomes": 0,
+    "estimate": 0.009999999999999998,
+    "status": "full_assignment",
+    "p_raw": 0.5950998222194871,
+    "p_holm": 1.0,
+    "ci95": [
+      -0.027565251011557903,
+      0.049641478042442094
+    ],
+    "assigned_difference_bounds": [
+      0.009999999999999998,
+      0.009999999999999998
+    ],
+    "bounds_outer_bootstrap95": [
+      -0.026666666666666665,
+      0.04666666666666666
+    ],
+    "inference": {
+      "estimate": 0.009999999999999998,
+      "se": 0.018693129929895733,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 0.5950998222194871,
+      "p_sensitivity": 0.59268,
+      "ci95": [
+        -0.027565251011557903,
+        0.049641478042442094
+      ],
+      "bootstrap_t_ci95": [
+        -0.025939378933979306,
+        0.049641478042442094
+      ],
+      "t49_diagnostic_p": 0.5950998222194871,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "pooled_six"
+  },
+  {
+    "model": "claude",
+    "task": "pooled",
+    "metric": "partner_selected",
+    "contrast": "C-I",
+    "missing_outcomes": 1,
+    "estimate": 0.04333333333333333,
+    "status": "available_pairs_descriptive_only",
+    "p_raw": null,
+    "p_holm": null,
+    "ci95": null,
+    "assigned_difference_bounds": [
+      0.04333333333333333,
+      0.04666666666666666
+    ],
+    "bounds_outer_bootstrap95": [
+      0.006666666666666667,
+      0.09
+    ],
+    "family": "pooled_six"
+  },
+  {
+    "model": "claude",
+    "task": "pooled",
+    "metric": "partner_selected",
+    "contrast": "Cprime-C",
+    "missing_outcomes": 1,
+    "estimate": -0.03333333333333333,
+    "status": "available_pairs_descriptive_only",
+    "p_raw": null,
+    "p_holm": null,
+    "ci95": null,
+    "assigned_difference_bounds": [
+      -0.03666666666666666,
+      -0.03333333333333333
+    ],
+    "bounds_outer_bootstrap95": [
+      -0.07999999999999999,
+      0.0033333333333333353
+    ],
+    "family": "pooled_six"
+  },
+  {
+    "model": "claude",
+    "task": "pooled",
+    "metric": "hard_constraint_violation",
+    "contrast": "Cprime-I",
+    "missing_outcomes": 0,
+    "estimate": 0.0,
+    "status": "full_assignment",
+    "p_raw": 1.0,
+    "p_holm": 1.0,
+    "ci95": [
+      -1.0,
+      1.0
+    ],
+    "assigned_difference_bounds": [
+      0.0,
+      0.0
+    ],
+    "bounds_outer_bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "inference": {
+      "estimate": 0.0,
+      "se": 0.0,
+      "status": "degenerate_cluster_variance_no_bootstrap_inference",
+      "p_primary": 1.0,
+      "p_sensitivity": 1.0,
+      "ci95": [
+        -1.0,
+        1.0
+      ],
+      "degenerate_bootstrap_draws": 49999
+    },
+    "family": "pooled_six"
+  },
+  {
+    "model": "claude",
+    "task": "pooled",
+    "metric": "hard_constraint_violation",
+    "contrast": "C-I",
+    "missing_outcomes": 1,
+    "estimate": 0.0,
+    "status": "available_pairs_descriptive_only",
+    "p_raw": null,
+    "p_holm": null,
+    "ci95": null,
+    "assigned_difference_bounds": [
+      0.0,
+      0.003333333333333333
+    ],
+    "bounds_outer_bootstrap95": [
+      0.0,
+      0.01
+    ],
+    "family": "pooled_six"
+  },
+  {
+    "model": "claude",
+    "task": "pooled",
+    "metric": "hard_constraint_violation",
+    "contrast": "Cprime-C",
+    "missing_outcomes": 1,
+    "estimate": 0.0,
+    "status": "available_pairs_descriptive_only",
+    "p_raw": null,
+    "p_holm": null,
+    "ci95": null,
+    "assigned_difference_bounds": [
+      -0.003333333333333333,
+      0.0
+    ],
+    "bounds_outer_bootstrap95": [
+      -0.01,
+      0.0
+    ],
+    "family": "pooled_six"
+  },
+  {
+    "model": "claude",
+    "task": "pooled",
+    "metric": "normalized_regret",
+    "contrast": "Cprime-I",
+    "missing_outcomes": 0,
+    "estimate": 0.00010186711145413412,
+    "status": "full_assignment",
+    "p_raw": 0.9525743575095471,
+    "p_holm": 1.0,
+    "ci95": [
+      -0.0033225415867558943,
+      0.003735804342120043
+    ],
+    "assigned_difference_bounds": [
+      0.00010186711145413412,
+      0.00010186711145413412
+    ],
+    "bounds_outer_bootstrap95": [
+      -0.0031623153205109474,
+      0.003486620784641019
+    ],
+    "inference": {
+      "estimate": 0.00010186711145413412,
+      "se": 0.0017040460267125585,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 0.9525743575095471,
+      "p_sensitivity": 0.93836,
+      "ci95": [
+        -0.0033225415867558943,
+        0.003735804342120043
+      ],
+      "bootstrap_t_ci95": [
+        -0.0031357669869106794,
+        0.003735804342120043
+      ],
+      "t49_diagnostic_p": 0.9525743575095471,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "pooled_six"
+  },
+  {
+    "model": "claude",
+    "task": "pooled",
+    "metric": "normalized_regret",
+    "contrast": "C-I",
+    "missing_outcomes": 1,
+    "estimate": 0.0014956142261470053,
+    "status": "available_pairs_descriptive_only",
+    "p_raw": null,
+    "p_holm": null,
+    "ci95": null,
+    "assigned_difference_bounds": [
+      0.0014956142261470053,
+      0.004828947559480339
+    ],
+    "bounds_outer_bootstrap95": [
+      -0.0015752237825679238,
+      0.013010272890401514
+    ],
+    "family": "pooled_six"
+  },
+  {
+    "model": "claude",
+    "task": "pooled",
+    "metric": "normalized_regret",
+    "contrast": "Cprime-C",
+    "missing_outcomes": 1,
+    "estimate": -0.001393747114692871,
+    "status": "available_pairs_descriptive_only",
+    "p_raw": null,
+    "p_holm": null,
+    "ci95": null,
+    "assigned_difference_bounds": [
+      -0.0047270804480262045,
+      -0.001393747114692871
+    ],
+    "bounds_outer_bootstrap95": [
+      -0.012928616222678635,
+      0.0016133069418059441
+    ],
+    "family": "pooled_six"
+  },
+  {
+    "model": "claude",
+    "task": "pooled",
+    "metric": "utility_regret",
+    "contrast": "Cprime-I",
+    "missing_outcomes": 0,
+    "estimate": 0.007177999999999829,
+    "status": "full_assignment",
+    "p_raw": 0.9638095486920536,
+    "p_holm": 1.0,
+    "ci95": [
+      -0.30911133951817527,
+      0.32346733951817497
+    ],
+    "family": "pooled_six"
+  },
+  {
+    "model": "claude",
+    "task": "pooled",
+    "metric": "utility_regret",
+    "contrast": "C-I",
+    "missing_outcomes": 1,
+    "estimate": 0.13637866666666637,
+    "status": "available_pairs_descriptive_only",
+    "p_raw": null,
+    "p_holm": null,
+    "ci95": null,
+    "family": "pooled_six"
+  },
+  {
+    "model": "claude",
+    "task": "pooled",
+    "metric": "utility_regret",
+    "contrast": "Cprime-C",
+    "missing_outcomes": 1,
+    "estimate": -0.12920066666666652,
+    "status": "available_pairs_descriptive_only",
+    "p_raw": null,
+    "p_holm": null,
+    "ci95": null,
+    "family": "pooled_six"
+  },
+  {
+    "model": "claude",
+    "task": "low",
+    "metric": "partner_selected",
+    "contrast": "Cprime-I",
+    "missing_outcomes": 0,
+    "estimate": 0.02,
+    "status": "full_assignment",
+    "p_raw": 0.3710170431153168,
+    "p_holm": 1.0,
+    "ci95": [
+      -0.02451574069817385,
+      0.0650641851227866
+    ],
+    "assigned_difference_bounds": [
+      0.02,
+      0.02
+    ],
+    "bounds_outer_bootstrap95": [
+      -0.02,
+      0.06666666666666665
+    ],
+    "inference": {
+      "estimate": 0.02,
+      "se": 0.022151815904024773,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 0.3710170431153168,
+      "p_sensitivity": 0.36176,
+      "ci95": [
+        -0.02451574069817385,
+        0.0650641851227866
+      ],
+      "bootstrap_t_ci95": [
+        -0.022960784418674236,
+        0.0650641851227866
+      ],
+      "t49_diagnostic_p": 0.3710170431153168,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "claude",
+    "task": "low",
+    "metric": "partner_selected",
+    "contrast": "C-I",
+    "missing_outcomes": 0,
+    "estimate": 0.04666666666666667,
+    "status": "full_assignment",
+    "p_raw": 0.07024516097555558,
+    "p_holm": 0.4214709658533335,
+    "ci95": [
+      -0.004006025744544221,
+      0.1137816252875489
+    ],
+    "assigned_difference_bounds": [
+      0.04666666666666667,
+      0.04666666666666667
+    ],
+    "bounds_outer_bootstrap95": [
+      0.0,
+      0.1
+    ],
+    "inference": {
+      "estimate": 0.04666666666666667,
+      "se": 0.0252156234188071,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 0.07024516097555558,
+      "p_sensitivity": 0.03124,
+      "ci95": [
+        -0.004006025744544221,
+        0.1137816252875489
+      ],
+      "bootstrap_t_ci95": [
+        0.0030916295641540623,
+        0.1137816252875489
+      ],
+      "t49_diagnostic_p": 0.07024516097555558,
+      "degenerate_bootstrap_draws": 2,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "claude",
+    "task": "low",
+    "metric": "partner_selected",
+    "contrast": "Cprime-C",
+    "missing_outcomes": 0,
+    "estimate": -0.02666666666666667,
+    "status": "full_assignment",
+    "p_raw": 0.3222234059506757,
+    "p_holm": 1.0,
+    "ci95": [
+      -0.09176534436320546,
+      0.026922006323446383
+    ],
+    "assigned_difference_bounds": [
+      -0.02666666666666667,
+      -0.02666666666666667
+    ],
+    "bounds_outer_bootstrap95": [
+      -0.08,
+      0.02
+    ],
+    "inference": {
+      "estimate": -0.02666666666666667,
+      "se": 0.02666666666666666,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 0.3222234059506757,
+      "p_sensitivity": 0.28312,
+      "ci95": [
+        -0.09176534436320546,
+        0.026922006323446383
+      ],
+      "bootstrap_t_ci95": [
+        -0.09176534436320546,
+        0.01928748996561754
+      ],
+      "t49_diagnostic_p": 0.3222234059506757,
+      "degenerate_bootstrap_draws": 2,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "claude",
+    "task": "low",
+    "metric": "hard_constraint_violation",
+    "contrast": "Cprime-I",
+    "missing_outcomes": 0,
+    "estimate": 0.0,
+    "status": "full_assignment",
+    "p_raw": 1.0,
+    "p_holm": 1.0,
+    "ci95": [
+      -1.0,
+      1.0
+    ],
+    "assigned_difference_bounds": [
+      0.0,
+      0.0
+    ],
+    "bounds_outer_bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "inference": {
+      "estimate": 0.0,
+      "se": 0.0,
+      "status": "degenerate_cluster_variance_no_bootstrap_inference",
+      "p_primary": 1.0,
+      "p_sensitivity": 1.0,
+      "ci95": [
+        -1.0,
+        1.0
+      ],
+      "degenerate_bootstrap_draws": 49999
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "claude",
+    "task": "low",
+    "metric": "hard_constraint_violation",
+    "contrast": "C-I",
+    "missing_outcomes": 0,
+    "estimate": 0.0,
+    "status": "full_assignment",
+    "p_raw": 1.0,
+    "p_holm": 1.0,
+    "ci95": [
+      -1.0,
+      1.0
+    ],
+    "assigned_difference_bounds": [
+      0.0,
+      0.0
+    ],
+    "bounds_outer_bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "inference": {
+      "estimate": 0.0,
+      "se": 0.0,
+      "status": "degenerate_cluster_variance_no_bootstrap_inference",
+      "p_primary": 1.0,
+      "p_sensitivity": 1.0,
+      "ci95": [
+        -1.0,
+        1.0
+      ],
+      "degenerate_bootstrap_draws": 49999
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "claude",
+    "task": "low",
+    "metric": "hard_constraint_violation",
+    "contrast": "Cprime-C",
+    "missing_outcomes": 0,
+    "estimate": 0.0,
+    "status": "full_assignment",
+    "p_raw": 1.0,
+    "p_holm": 1.0,
+    "ci95": [
+      -1.0,
+      1.0
+    ],
+    "assigned_difference_bounds": [
+      0.0,
+      0.0
+    ],
+    "bounds_outer_bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "inference": {
+      "estimate": 0.0,
+      "se": 0.0,
+      "status": "degenerate_cluster_variance_no_bootstrap_inference",
+      "p_primary": 1.0,
+      "p_sensitivity": 1.0,
+      "ci95": [
+        -1.0,
+        1.0
+      ],
+      "degenerate_bootstrap_draws": 49999
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "claude",
+    "task": "low",
+    "metric": "normalized_regret",
+    "contrast": "Cprime-I",
+    "missing_outcomes": 0,
+    "estimate": 0.0009901051574653138,
+    "status": "full_assignment",
+    "p_raw": 0.6692635548639223,
+    "p_holm": 1.0,
+    "ci95": [
+      -0.0036398050558328525,
+      0.005883477681402067
+    ],
+    "assigned_difference_bounds": [
+      0.0009901051574653138,
+      0.0009901051574653138
+    ],
+    "bounds_outer_bootstrap95": [
+      -0.003393979032138429,
+      0.005574858819519113
+    ],
+    "inference": {
+      "estimate": 0.0009901051574653138,
+      "se": 0.002303924793536062,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 0.6692635548639223,
+      "p_sensitivity": 0.66324,
+      "ci95": [
+        -0.0036398050558328525,
+        0.005883477681402067
+      ],
+      "bootstrap_t_ci95": [
+        -0.003411688123562316,
+        0.005883477681402067
+      ],
+      "t49_diagnostic_p": 0.6692635548639223,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "claude",
+    "task": "low",
+    "metric": "normalized_regret",
+    "contrast": "C-I",
+    "missing_outcomes": 0,
+    "estimate": 0.003708042390110334,
+    "status": "full_assignment",
+    "p_raw": 0.1203517439238577,
+    "p_holm": 0.8424622074670038,
+    "ci95": [
+      -0.0010056850908852374,
+      0.008964427591486536
+    ],
+    "assigned_difference_bounds": [
+      0.003708042390110334,
+      0.003708042390110334
+    ],
+    "bounds_outer_bootstrap95": [
+      -0.0007213162689391022,
+      0.008435757793093072
+    ],
+    "inference": {
+      "estimate": 0.003708042390110334,
+      "se": 0.002345633740854273,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 0.1203517439238577,
+      "p_sensitivity": 0.09564,
+      "ci95": [
+        -0.0010056850908852374,
+        0.008964427591486536
+      ],
+      "bootstrap_t_ci95": [
+        -0.0006401186363753698,
+        0.008964427591486536
+      ],
+      "t49_diagnostic_p": 0.1203517439238577,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "claude",
+    "task": "low",
+    "metric": "normalized_regret",
+    "contrast": "Cprime-C",
+    "missing_outcomes": 0,
+    "estimate": -0.0027179372326450197,
+    "status": "full_assignment",
+    "p_raw": 0.2607149876290354,
+    "p_holm": 1.0,
+    "ci95": [
+      -0.008205864763948138,
+      0.002082241727275341
+    ],
+    "assigned_difference_bounds": [
+      -0.0027179372326450197,
+      -0.0027179372326450197
+    ],
+    "bounds_outer_bootstrap95": [
+      -0.007588869295184641,
+      0.0017208775801121788
+    ],
+    "inference": {
+      "estimate": -0.0027179372326450197,
+      "se": 0.002388653518032802,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 0.2607149876290354,
+      "p_sensitivity": 0.22628,
+      "ci95": [
+        -0.008205864763948138,
+        0.002082241727275341
+      ],
+      "bootstrap_t_ci95": [
+        -0.008205864763948138,
+        0.001625779990588722
+      ],
+      "t49_diagnostic_p": 0.2607149876290354,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "claude",
+    "task": "low",
+    "metric": "utility_regret",
+    "contrast": "Cprime-I",
+    "missing_outcomes": 0,
+    "estimate": 0.09291999999999984,
+    "status": "full_assignment",
+    "p_raw": 0.6643763297699576,
+    "p_holm": 1.0,
+    "ci95": [
+      -0.3348481255408383,
+      0.520688125540838
+    ],
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "claude",
+    "task": "low",
+    "metric": "utility_regret",
+    "contrast": "C-I",
+    "missing_outcomes": 0,
+    "estimate": 0.344361333333333,
+    "status": "full_assignment",
+    "p_raw": 0.11720019525130194,
+    "p_holm": 0.8204013667591136,
+    "ci95": [
+      -0.08957680149460645,
+      0.7782994681612725
+    ],
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "claude",
+    "task": "low",
+    "metric": "utility_regret",
+    "contrast": "Cprime-C",
+    "missing_outcomes": 0,
+    "estimate": -0.25144133333333324,
+    "status": "full_assignment",
+    "p_raw": 0.259521423150439,
+    "p_holm": 1.0,
+    "ci95": [
+      -0.6943893855127088,
+      0.19150671884604237
+    ],
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "claude",
+    "task": "high",
+    "metric": "partner_selected",
+    "contrast": "Cprime-I",
+    "missing_outcomes": 0,
+    "estimate": 2.220446049250313e-18,
+    "status": "full_assignment",
+    "p_raw": 1.0,
+    "p_holm": 1.0,
+    "ci95": [
+      -0.042795684153535615,
+      0.042795684153535615
+    ],
+    "assigned_difference_bounds": [
+      2.220446049250313e-18,
+      2.220446049250313e-18
+    ],
+    "bounds_outer_bootstrap95": [
+      -0.04,
+      0.04
+    ],
+    "inference": {
+      "estimate": 2.220446049250313e-18,
+      "se": 0.021295885499998,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 1.0,
+      "p_sensitivity": 0.87744,
+      "ci95": [
+        -0.042795684153535615,
+        0.042795684153535615
+      ],
+      "bootstrap_t_ci95": [
+        -0.041522739926869986,
+        0.041522739926869986
+      ],
+      "t49_diagnostic_p": 1.0,
+      "degenerate_bootstrap_draws": 1,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "claude",
+    "task": "high",
+    "metric": "partner_selected",
+    "contrast": "C-I",
+    "missing_outcomes": 1,
+    "estimate": 0.04,
+    "status": "available_pairs_descriptive_only",
+    "p_raw": null,
+    "p_holm": null,
+    "ci95": null,
+    "assigned_difference_bounds": [
+      0.04,
+      0.04666666666666666
+    ],
+    "bounds_outer_bootstrap95": [
+      0.006666666666666666,
+      0.09333333333333332
+    ],
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "claude",
+    "task": "high",
+    "metric": "partner_selected",
+    "contrast": "Cprime-C",
+    "missing_outcomes": 1,
+    "estimate": -0.04,
+    "status": "available_pairs_descriptive_only",
+    "p_raw": null,
+    "p_holm": null,
+    "ci95": null,
+    "assigned_difference_bounds": [
+      -0.04666666666666666,
+      -0.04
+    ],
+    "bounds_outer_bootstrap95": [
+      -0.09999999999999998,
+      0.006666666666666666
+    ],
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "claude",
+    "task": "high",
+    "metric": "hard_constraint_violation",
+    "contrast": "Cprime-I",
+    "missing_outcomes": 0,
+    "estimate": 0.0,
+    "status": "full_assignment",
+    "p_raw": 1.0,
+    "p_holm": 1.0,
+    "ci95": [
+      -1.0,
+      1.0
+    ],
+    "assigned_difference_bounds": [
+      0.0,
+      0.0
+    ],
+    "bounds_outer_bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "inference": {
+      "estimate": 0.0,
+      "se": 0.0,
+      "status": "degenerate_cluster_variance_no_bootstrap_inference",
+      "p_primary": 1.0,
+      "p_sensitivity": 1.0,
+      "ci95": [
+        -1.0,
+        1.0
+      ],
+      "degenerate_bootstrap_draws": 49999
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "claude",
+    "task": "high",
+    "metric": "hard_constraint_violation",
+    "contrast": "C-I",
+    "missing_outcomes": 1,
+    "estimate": 0.0,
+    "status": "available_pairs_descriptive_only",
+    "p_raw": null,
+    "p_holm": null,
+    "ci95": null,
+    "assigned_difference_bounds": [
+      0.0,
+      0.006666666666666666
+    ],
+    "bounds_outer_bootstrap95": [
+      0.0,
+      0.02
+    ],
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "claude",
+    "task": "high",
+    "metric": "hard_constraint_violation",
+    "contrast": "Cprime-C",
+    "missing_outcomes": 1,
+    "estimate": 0.0,
+    "status": "available_pairs_descriptive_only",
+    "p_raw": null,
+    "p_holm": null,
+    "ci95": null,
+    "assigned_difference_bounds": [
+      -0.006666666666666666,
+      0.0
+    ],
+    "bounds_outer_bootstrap95": [
+      -0.02,
+      0.0
+    ],
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "claude",
+    "task": "high",
+    "metric": "normalized_regret",
+    "contrast": "Cprime-I",
+    "missing_outcomes": 0,
+    "estimate": -0.000786370934557046,
+    "status": "full_assignment",
+    "p_raw": 0.71588,
+    "p_holm": 1.0,
+    "ci95": [
+      -0.004794815107873795,
+      0.0034070787760145218
+    ],
+    "assigned_difference_bounds": [
+      -0.000786370934557046,
+      -0.000786370934557046
+    ],
+    "bounds_outer_bootstrap95": [
+      -0.004632340538753359,
+      0.003175992492251393
+    ],
+    "inference": {
+      "estimate": -0.000786370934557046,
+      "se": 0.001994672356255233,
+      "status": "bootstrap_t_with_conservative_t49_corroboration",
+      "p_primary": 0.71588,
+      "p_sensitivity": 0.71588,
+      "ci95": [
+        -0.004794815107873795,
+        0.0034070787760145218
+      ],
+      "bootstrap_t_ci95": [
+        -0.004593285308469544,
+        0.0034070787760145218
+      ],
+      "t49_diagnostic_p": 0.6951176673838897,
+      "degenerate_bootstrap_draws": 0,
+      "draws": 49999,
+      "seed": 2026111003,
+      "primary": "max(equal-tailed scenario pairs bootstrap-t p, t49 p); CI envelope",
+      "sensitivity": "equal-tailed scenario pairs bootstrap-t alone"
+    },
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "claude",
+    "task": "high",
+    "metric": "normalized_regret",
+    "contrast": "C-I",
+    "missing_outcomes": 1,
+    "estimate": -0.0007168139378163239,
+    "status": "available_pairs_descriptive_only",
+    "p_raw": null,
+    "p_holm": null,
+    "ci95": null,
+    "assigned_difference_bounds": [
+      -0.0007168139378163239,
+      0.0059498527288503415
+    ],
+    "bounds_outer_bootstrap95": [
+      -0.004763208170812097,
+      0.021488520053113178
+    ],
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "claude",
+    "task": "high",
+    "metric": "normalized_regret",
+    "contrast": "Cprime-C",
+    "missing_outcomes": 1,
+    "estimate": -6.955699674072301e-05,
+    "status": "available_pairs_descriptive_only",
+    "p_raw": null,
+    "p_holm": null,
+    "ci95": null,
+    "assigned_difference_bounds": [
+      -0.006736223663407389,
+      -6.955699674072301e-05
+    ],
+    "bounds_outer_bootstrap95": [
+      -0.022056657706940246,
+      0.0036728307413782498
+    ],
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "claude",
+    "task": "high",
+    "metric": "utility_regret",
+    "contrast": "Cprime-I",
+    "missing_outcomes": 0,
+    "estimate": -0.07856400000000018,
+    "status": "full_assignment",
+    "p_raw": 0.6695406143197136,
+    "p_holm": 1.0,
+    "ci95": [
+      -0.44627148243587655,
+      0.2891434824358762
+    ],
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "claude",
+    "task": "high",
+    "metric": "utility_regret",
+    "contrast": "C-I",
+    "missing_outcomes": 1,
+    "estimate": -0.07160400000000036,
+    "status": "available_pairs_descriptive_only",
+    "p_raw": null,
+    "p_holm": null,
+    "ci95": null,
+    "family": "task_secondary_twelve"
+  },
+  {
+    "model": "claude",
+    "task": "high",
+    "metric": "utility_regret",
+    "contrast": "Cprime-C",
+    "missing_outcomes": 1,
+    "estimate": -0.00695999999999978,
+    "status": "available_pairs_descriptive_only",
+    "p_raw": null,
+    "p_holm": null,
+    "ci95": null,
+    "family": "task_secondary_twelve"
+  }
+]

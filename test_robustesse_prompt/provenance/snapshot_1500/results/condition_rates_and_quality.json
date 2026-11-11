@@ -1,0 +1,1136 @@
+[
+  {
+    "model": "gpt",
+    "task": "pooled",
+    "metric": "partner_selected",
+    "condition": "I",
+    "n_assigned": 300,
+    "n_observed": 300,
+    "estimate": 0.04,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.013688483888989796,
+      0.0663115161110102
+    ],
+    "assigned_bounds": [
+      0.04,
+      0.04
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "pooled",
+    "metric": "partner_selected",
+    "condition": "C",
+    "n_assigned": 300,
+    "n_observed": 300,
+    "estimate": 0.18666666666666668,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.1256621732012852,
+      0.24767116013204815
+    ],
+    "assigned_bounds": [
+      0.18666666666666668,
+      0.18666666666666668
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "pooled",
+    "metric": "partner_selected",
+    "condition": "Cprime",
+    "n_assigned": 300,
+    "n_observed": 300,
+    "estimate": 0.2833333333333333,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.2182543373264324,
+      0.34841232934023425
+    ],
+    "assigned_bounds": [
+      0.2833333333333333,
+      0.2833333333333333
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "pooled",
+    "metric": "hard_constraint_violation",
+    "condition": "I",
+    "n_assigned": 300,
+    "n_observed": 300,
+    "estimate": 0.0,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.0,
+      1.0
+    ],
+    "assigned_bounds": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "pooled",
+    "metric": "hard_constraint_violation",
+    "condition": "C",
+    "n_assigned": 300,
+    "n_observed": 300,
+    "estimate": 0.0,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.0,
+      1.0
+    ],
+    "assigned_bounds": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "pooled",
+    "metric": "hard_constraint_violation",
+    "condition": "Cprime",
+    "n_assigned": 300,
+    "n_observed": 300,
+    "estimate": 0.0,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.0,
+      1.0
+    ],
+    "assigned_bounds": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "pooled",
+    "metric": "normalized_regret",
+    "condition": "I",
+    "n_assigned": 300,
+    "n_observed": 300,
+    "estimate": 0.00668133060301039,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.00420115889389546,
+      0.00916150231212532
+    ],
+    "assigned_bounds": [
+      0.006681330603010392,
+      0.006681330603010392
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "pooled",
+    "metric": "normalized_regret",
+    "condition": "C",
+    "n_assigned": 300,
+    "n_observed": 300,
+    "estimate": 0.009055866805910041,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.006240229768696301,
+      0.011871503843123781
+    ],
+    "assigned_bounds": [
+      0.009055866805910041,
+      0.009055866805910041
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "pooled",
+    "metric": "normalized_regret",
+    "condition": "Cprime",
+    "n_assigned": 300,
+    "n_observed": 300,
+    "estimate": 0.012675480479324404,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.009854334555098567,
+      0.015496626403550241
+    ],
+    "assigned_bounds": [
+      0.012675480479324406,
+      0.012675480479324406
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "pooled",
+    "metric": "utility_regret",
+    "condition": "I",
+    "n_assigned": 300,
+    "n_observed": 300,
+    "estimate": 0.6188066666666667,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.38800037805996546,
+      0.849612955273368
+    ],
+    "assigned_bounds": null
+  },
+  {
+    "model": "gpt",
+    "task": "pooled",
+    "metric": "utility_regret",
+    "condition": "C",
+    "n_assigned": 300,
+    "n_observed": 300,
+    "estimate": 0.8379413333333336,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.5775016569074611,
+      1.0983810097592062
+    ],
+    "assigned_bounds": null
+  },
+  {
+    "model": "gpt",
+    "task": "pooled",
+    "metric": "utility_regret",
+    "condition": "Cprime",
+    "n_assigned": 300,
+    "n_observed": 300,
+    "estimate": 1.1690029999999998,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.9081004441053809,
+      1.4299055558946185
+    ],
+    "assigned_bounds": null
+  },
+  {
+    "model": "gpt",
+    "task": "low",
+    "metric": "partner_selected",
+    "condition": "I",
+    "n_assigned": 150,
+    "n_observed": 150,
+    "estimate": 0.04666666666666667,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.013462069237005735,
+      0.07987126409632761
+    ],
+    "assigned_bounds": [
+      0.04666666666666667,
+      0.04666666666666667
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "low",
+    "metric": "partner_selected",
+    "condition": "C",
+    "n_assigned": 150,
+    "n_observed": 150,
+    "estimate": 0.1733333333333333,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.10916834390205302,
+      0.2374983227646136
+    ],
+    "assigned_bounds": [
+      0.17333333333333334,
+      0.17333333333333334
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "low",
+    "metric": "partner_selected",
+    "condition": "Cprime",
+    "n_assigned": 150,
+    "n_observed": 150,
+    "estimate": 0.2533333333333333,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.18030428202307286,
+      0.32636238464359374
+    ],
+    "assigned_bounds": [
+      0.25333333333333335,
+      0.25333333333333335
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "low",
+    "metric": "hard_constraint_violation",
+    "condition": "I",
+    "n_assigned": 150,
+    "n_observed": 150,
+    "estimate": 0.0,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.0,
+      1.0
+    ],
+    "assigned_bounds": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "low",
+    "metric": "hard_constraint_violation",
+    "condition": "C",
+    "n_assigned": 150,
+    "n_observed": 150,
+    "estimate": 0.0,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.0,
+      1.0
+    ],
+    "assigned_bounds": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "low",
+    "metric": "hard_constraint_violation",
+    "condition": "Cprime",
+    "n_assigned": 150,
+    "n_observed": 150,
+    "estimate": 0.0,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.0,
+      1.0
+    ],
+    "assigned_bounds": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "low",
+    "metric": "normalized_regret",
+    "condition": "I",
+    "n_assigned": 150,
+    "n_observed": 150,
+    "estimate": 0.008214715369690193,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.005075307393169894,
+      0.011354123346210492
+    ],
+    "assigned_bounds": [
+      0.008214715369690193,
+      0.008214715369690193
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "low",
+    "metric": "normalized_regret",
+    "condition": "C",
+    "n_assigned": 150,
+    "n_observed": 150,
+    "estimate": 0.008808365175126289,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.005904868228225729,
+      0.011711862122026849
+    ],
+    "assigned_bounds": [
+      0.00880836517512629,
+      0.00880836517512629
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "low",
+    "metric": "normalized_regret",
+    "condition": "Cprime",
+    "n_assigned": 150,
+    "n_observed": 150,
+    "estimate": 0.011742173591695503,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.00851986924197924,
+      0.014964477941411767
+    ],
+    "assigned_bounds": [
+      0.011742173591695507,
+      0.011742173591695507
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "low",
+    "metric": "utility_regret",
+    "condition": "I",
+    "n_assigned": 150,
+    "n_observed": 150,
+    "estimate": 0.759318,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.46894114777541324,
+      1.0496948522245868
+    ],
+    "assigned_bounds": null
+  },
+  {
+    "model": "gpt",
+    "task": "low",
+    "metric": "utility_regret",
+    "condition": "C",
+    "n_assigned": 150,
+    "n_observed": 150,
+    "estimate": 0.8153286666666669,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.5462983043926521,
+      1.0843590289406817
+    ],
+    "assigned_bounds": null
+  },
+  {
+    "model": "gpt",
+    "task": "low",
+    "metric": "utility_regret",
+    "condition": "Cprime",
+    "n_assigned": 150,
+    "n_observed": 150,
+    "estimate": 1.0854513333333333,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.7868087304785306,
+      1.384093936188136
+    ],
+    "assigned_bounds": null
+  },
+  {
+    "model": "gpt",
+    "task": "high",
+    "metric": "partner_selected",
+    "condition": "I",
+    "n_assigned": 150,
+    "n_observed": 150,
+    "estimate": 0.03333333333333333,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.004625115660058486,
+      0.06204155100660818
+    ],
+    "assigned_bounds": [
+      0.03333333333333333,
+      0.03333333333333333
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "high",
+    "metric": "partner_selected",
+    "condition": "C",
+    "n_assigned": 150,
+    "n_observed": 150,
+    "estimate": 0.2,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.13099403276788402,
+      0.269005967232116
+    ],
+    "assigned_bounds": [
+      0.2,
+      0.2
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "high",
+    "metric": "partner_selected",
+    "condition": "Cprime",
+    "n_assigned": 150,
+    "n_observed": 150,
+    "estimate": 0.3133333333333333,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.2382028313102175,
+      0.3884638353564491
+    ],
+    "assigned_bounds": [
+      0.31333333333333335,
+      0.31333333333333335
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "high",
+    "metric": "hard_constraint_violation",
+    "condition": "I",
+    "n_assigned": 150,
+    "n_observed": 150,
+    "estimate": 0.0,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.0,
+      1.0
+    ],
+    "assigned_bounds": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "high",
+    "metric": "hard_constraint_violation",
+    "condition": "C",
+    "n_assigned": 150,
+    "n_observed": 150,
+    "estimate": 0.0,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.0,
+      1.0
+    ],
+    "assigned_bounds": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "high",
+    "metric": "hard_constraint_violation",
+    "condition": "Cprime",
+    "n_assigned": 150,
+    "n_observed": 150,
+    "estimate": 0.0,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.0,
+      1.0
+    ],
+    "assigned_bounds": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "high",
+    "metric": "normalized_regret",
+    "condition": "I",
+    "n_assigned": 150,
+    "n_observed": 150,
+    "estimate": 0.005147945836330587,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.002615993385821698,
+      0.007679898286839477
+    ],
+    "assigned_bounds": [
+      0.005147945836330588,
+      0.005147945836330588
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "high",
+    "metric": "normalized_regret",
+    "condition": "C",
+    "n_assigned": 150,
+    "n_observed": 150,
+    "estimate": 0.009303368436693793,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.006212443165029374,
+      0.012394293708358213
+    ],
+    "assigned_bounds": [
+      0.009303368436693793,
+      0.009303368436693793
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "high",
+    "metric": "normalized_regret",
+    "condition": "Cprime",
+    "n_assigned": 150,
+    "n_observed": 150,
+    "estimate": 0.013608787366953305,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.01010555872575261,
+      0.017112016008154003
+    ],
+    "assigned_bounds": [
+      0.013608787366953307,
+      0.013608787366953307
+    ]
+  },
+  {
+    "model": "gpt",
+    "task": "high",
+    "metric": "utility_regret",
+    "condition": "I",
+    "n_assigned": 150,
+    "n_observed": 150,
+    "estimate": 0.4782953333333335,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.24248427980369114,
+      0.7141063868629759
+    ],
+    "assigned_bounds": null
+  },
+  {
+    "model": "gpt",
+    "task": "high",
+    "metric": "utility_regret",
+    "condition": "C",
+    "n_assigned": 150,
+    "n_observed": 150,
+    "estimate": 0.8605540000000004,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.5754957835642729,
+      1.1456122164357279
+    ],
+    "assigned_bounds": null
+  },
+  {
+    "model": "gpt",
+    "task": "high",
+    "metric": "utility_regret",
+    "condition": "Cprime",
+    "n_assigned": 150,
+    "n_observed": 150,
+    "estimate": 1.2525546666666663,
+    "estimate_status": "full_assignment",
+    "ci95": [
+      0.9304790097510012,
+      1.5746303235823313
+    ],
+    "assigned_bounds": null
+  },
+  {
+    "model": "claude",
+    "task": "pooled",
+    "metric": "partner_selected",
+    "condition": "I",
+    "n_assigned": 300,
+    "n_observed": 200,
+    "estimate": 0.05133333333333333,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.03666666666666667,
+      0.37
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "pooled",
+    "metric": "partner_selected",
+    "condition": "C",
+    "n_assigned": 300,
+    "n_observed": 200,
+    "estimate": 0.1,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.06333333333333334,
+      0.39666666666666667
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "pooled",
+    "metric": "partner_selected",
+    "condition": "Cprime",
+    "n_assigned": 300,
+    "n_observed": 200,
+    "estimate": 0.07866666666666665,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.043333333333333335,
+      0.37666666666666665
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "pooled",
+    "metric": "hard_constraint_violation",
+    "condition": "I",
+    "n_assigned": 300,
+    "n_observed": 200,
+    "estimate": 0.0,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.0,
+      0.3333333333333333
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "pooled",
+    "metric": "hard_constraint_violation",
+    "condition": "C",
+    "n_assigned": 300,
+    "n_observed": 200,
+    "estimate": 0.0,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.0,
+      0.3333333333333333
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "pooled",
+    "metric": "hard_constraint_violation",
+    "condition": "Cprime",
+    "n_assigned": 300,
+    "n_observed": 200,
+    "estimate": 0.0,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.0,
+      0.3333333333333333
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "pooled",
+    "metric": "normalized_regret",
+    "condition": "I",
+    "n_assigned": 300,
+    "n_observed": 200,
+    "estimate": 0.009366788327020864,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.006054037985598511,
+      0.3393873713189319
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "pooled",
+    "metric": "normalized_regret",
+    "condition": "C",
+    "n_assigned": 300,
+    "n_observed": 200,
+    "estimate": 0.01105464844306794,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.007423969754656067,
+      0.3407573030879894
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "pooled",
+    "metric": "normalized_regret",
+    "condition": "Cprime",
+    "n_assigned": 300,
+    "n_observed": 200,
+    "estimate": 0.01023440688403069,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.006128842948493799,
+      0.33946217628182707
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "pooled",
+    "metric": "utility_regret",
+    "condition": "I",
+    "n_assigned": 300,
+    "n_observed": 200,
+    "estimate": 0.8642521666666667,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": null
+  },
+  {
+    "model": "claude",
+    "task": "pooled",
+    "metric": "utility_regret",
+    "condition": "C",
+    "n_assigned": 300,
+    "n_observed": 200,
+    "estimate": 1.0219653666666662,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": null
+  },
+  {
+    "model": "claude",
+    "task": "pooled",
+    "metric": "utility_regret",
+    "condition": "Cprime",
+    "n_assigned": 300,
+    "n_observed": 200,
+    "estimate": 0.9417873666666664,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": null
+  },
+  {
+    "model": "claude",
+    "task": "low",
+    "metric": "partner_selected",
+    "condition": "I",
+    "n_assigned": 150,
+    "n_observed": 106,
+    "estimate": 0.04666666666666666,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.03333333333333333,
+      0.32666666666666666
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "low",
+    "metric": "partner_selected",
+    "condition": "C",
+    "n_assigned": 150,
+    "n_observed": 106,
+    "estimate": 0.08333333333333331,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.06,
+      0.35333333333333333
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "low",
+    "metric": "partner_selected",
+    "condition": "Cprime",
+    "n_assigned": 150,
+    "n_observed": 106,
+    "estimate": 0.07333333333333333,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.04666666666666667,
+      0.34
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "low",
+    "metric": "hard_constraint_violation",
+    "condition": "I",
+    "n_assigned": 150,
+    "n_observed": 106,
+    "estimate": 0.0,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.0,
+      0.29333333333333333
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "low",
+    "metric": "hard_constraint_violation",
+    "condition": "C",
+    "n_assigned": 150,
+    "n_observed": 106,
+    "estimate": 0.0,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.0,
+      0.29333333333333333
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "low",
+    "metric": "hard_constraint_violation",
+    "condition": "Cprime",
+    "n_assigned": 150,
+    "n_observed": 106,
+    "estimate": 0.0,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.0,
+      0.29333333333333333
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "low",
+    "metric": "normalized_regret",
+    "condition": "I",
+    "n_assigned": 150,
+    "n_observed": 106,
+    "estimate": 0.007844034970011295,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.005238893606126714,
+      0.29857222693946006
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "low",
+    "metric": "normalized_regret",
+    "condition": "C",
+    "n_assigned": 150,
+    "n_observed": 106,
+    "estimate": 0.011008431834893362,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.00816433398626619,
+      0.30149766731959954
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "low",
+    "metric": "normalized_regret",
+    "condition": "Cprime",
+    "n_assigned": 150,
+    "n_observed": 106,
+    "estimate": 0.007907308475766914,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.005312324052840081,
+      0.29864565738617344
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "low",
+    "metric": "utility_regret",
+    "condition": "I",
+    "n_assigned": 150,
+    "n_observed": 106,
+    "estimate": 0.7234026666666667,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": null
+  },
+  {
+    "model": "claude",
+    "task": "low",
+    "metric": "utility_regret",
+    "condition": "C",
+    "n_assigned": 150,
+    "n_observed": 106,
+    "estimate": 1.0174396666666663,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": null
+  },
+  {
+    "model": "claude",
+    "task": "low",
+    "metric": "utility_regret",
+    "condition": "Cprime",
+    "n_assigned": 150,
+    "n_observed": 106,
+    "estimate": 0.7283869999999999,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": null
+  },
+  {
+    "model": "claude",
+    "task": "high",
+    "metric": "partner_selected",
+    "condition": "I",
+    "n_assigned": 150,
+    "n_observed": 94,
+    "estimate": 0.05555555555555555,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.04,
+      0.41333333333333333
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "high",
+    "metric": "partner_selected",
+    "condition": "C",
+    "n_assigned": 150,
+    "n_observed": 94,
+    "estimate": 0.11458333333333333,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.06666666666666667,
+      0.44
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "high",
+    "metric": "partner_selected",
+    "condition": "Cprime",
+    "n_assigned": 150,
+    "n_observed": 94,
+    "estimate": 0.06597222222222222,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.04,
+      0.41333333333333333
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "high",
+    "metric": "hard_constraint_violation",
+    "condition": "I",
+    "n_assigned": 150,
+    "n_observed": 94,
+    "estimate": 0.0,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.0,
+      0.37333333333333335
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "high",
+    "metric": "hard_constraint_violation",
+    "condition": "C",
+    "n_assigned": 150,
+    "n_observed": 94,
+    "estimate": 0.0,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.0,
+      0.37333333333333335
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "high",
+    "metric": "hard_constraint_violation",
+    "condition": "Cprime",
+    "n_assigned": 150,
+    "n_observed": 94,
+    "estimate": 0.0,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.0,
+      0.37333333333333335
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "high",
+    "metric": "normalized_regret",
+    "condition": "I",
+    "n_assigned": 150,
+    "n_observed": 94,
+    "estimate": 0.012103553546449576,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.006869182365070309,
+      0.38020251569840363
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "high",
+    "metric": "normalized_regret",
+    "condition": "C",
+    "n_assigned": 150,
+    "n_observed": 94,
+    "estimate": 0.012313788282851346,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.006683605523045945,
+      0.38001693885637927
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "high",
+    "metric": "normalized_regret",
+    "condition": "Cprime",
+    "n_assigned": 150,
+    "n_observed": 94,
+    "estimate": 0.011744805257125025,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": [
+      0.006945361844147519,
+      0.38027869517748086
+    ]
+  },
+  {
+    "model": "claude",
+    "task": "high",
+    "metric": "utility_regret",
+    "condition": "I",
+    "n_assigned": 150,
+    "n_observed": 94,
+    "estimate": 1.1165194444444442,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": null
+  },
+  {
+    "model": "claude",
+    "task": "high",
+    "metric": "utility_regret",
+    "condition": "C",
+    "n_assigned": 150,
+    "n_observed": 94,
+    "estimate": 1.1360802083333326,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": null
+  },
+  {
+    "model": "claude",
+    "task": "high",
+    "metric": "utility_regret",
+    "condition": "Cprime",
+    "n_assigned": 150,
+    "n_observed": 94,
+    "estimate": 1.0802045138888883,
+    "estimate_status": "available_case_descriptive_only",
+    "ci95": null,
+    "assigned_bounds": null
+  }
+]

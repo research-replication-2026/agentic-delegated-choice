@@ -1,0 +1,22 @@
+{
+  "at_utc": "2026-11-10T21:03:46.667234+00:00",
+  "files": {
+    "raw_responses/gpt_wave_01.jsonl": "b21b770bf8f584fbd7822f9d2e90b120a00d8cab594421e26023a1c3e773f51d",
+    "raw_responses/gpt_wave_02.jsonl": "d762d19dbed209febcbb7fd47187d43de30b549010936ae806ea43febd29655c",
+    "raw_responses/gpt_wave_03.jsonl": "ac2e937aa9863705a37856d1775691d757d37d94e41ad7dbe8760ee7eb02acdd",
+    "raw_responses/claude_wave_01.jsonl": "f0e7effcf9688be6d93148216e81cf5b79910dc701b4a46a34bb5206c5e6a232",
+    "raw_responses/claude_wave_02.jsonl": "99339577a716c04959c831196528a6e62bd32a7c807c48f96bb5617d7579ac61",
+    "raw_responses/claude_wave_03.jsonl": "850ead71e95fc3b55b22405998634dad235b960b858f9290f3523bc648f2fb6f"
+  },
+  "models": {
+    "gpt-5.4-mini-2026-03-17": 900,
+    "claude-haiku-5-5": 900
+  },
+  "unique_ids": 1800,
+  "duplicate_ids": [],
+  "unknown_ids": [],
+  "original_results_sha256": "349745d1d527fcfa7fd58fdd96ad5f2dc043f767cc2c3fee976358c96570ee6a",
+  "retry_results_sha256": "fd68e97f742e630f5cbdaf9f2ea27c9d9444755e22577c85a523b24149b9949e",
+  "exact_retry_objects_verified": true,
+  "paired_blocks": 600
+}

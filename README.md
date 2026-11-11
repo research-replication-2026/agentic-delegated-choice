@@ -33,3 +33,7 @@ Create a clean Python environment, install the required packages, inspect the lo
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
+
+## Supplementary prompt wording robustness test
+
+The [prompt wording robustness package](test_robustesse_prompt/README.md) archives a separate supplementary experiment with 1,800 response envelopes (900 GPT and 900 Claude), 1,799 identifiable choices, exact requests, offline reproduction, final results, and collection amendments. It preserves the invalid Claude selection and discloses recovery after inspection of interim results.

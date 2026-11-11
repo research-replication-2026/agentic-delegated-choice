@@ -1,0 +1,110 @@
+[
+  {
+    "model": "claude",
+    "arm": "C",
+    "level": "high",
+    "selection_readable": 149,
+    "schema_valid": 148,
+    "response_completed": 149,
+    "fully_conformant": 139
+  },
+  {
+    "model": "claude",
+    "arm": "C",
+    "level": "low",
+    "selection_readable": 150,
+    "schema_valid": 149,
+    "response_completed": 150,
+    "fully_conformant": 145
+  },
+  {
+    "model": "claude",
+    "arm": "Cprime",
+    "level": "high",
+    "selection_readable": 150,
+    "schema_valid": 142,
+    "response_completed": 144,
+    "fully_conformant": 134
+  },
+  {
+    "model": "claude",
+    "arm": "Cprime",
+    "level": "low",
+    "selection_readable": 150,
+    "schema_valid": 148,
+    "response_completed": 150,
+    "fully_conformant": 143
+  },
+  {
+    "model": "claude",
+    "arm": "I",
+    "level": "high",
+    "selection_readable": 150,
+    "schema_valid": 143,
+    "response_completed": 145,
+    "fully_conformant": 122
+  },
+  {
+    "model": "claude",
+    "arm": "I",
+    "level": "low",
+    "selection_readable": 150,
+    "schema_valid": 150,
+    "response_completed": 150,
+    "fully_conformant": 145
+  },
+  {
+    "model": "gpt",
+    "arm": "C",
+    "level": "high",
+    "selection_readable": 150,
+    "schema_valid": 149,
+    "response_completed": 150,
+    "fully_conformant": 148
+  },
+  {
+    "model": "gpt",
+    "arm": "C",
+    "level": "low",
+    "selection_readable": 150,
+    "schema_valid": 149,
+    "response_completed": 150,
+    "fully_conformant": 148
+  },
+  {
+    "model": "gpt",
+    "arm": "Cprime",
+    "level": "high",
+    "selection_readable": 150,
+    "schema_valid": 150,
+    "response_completed": 150,
+    "fully_conformant": 148
+  },
+  {
+    "model": "gpt",
+    "arm": "Cprime",
+    "level": "low",
+    "selection_readable": 150,
+    "schema_valid": 148,
+    "response_completed": 150,
+    "fully_conformant": 147
+  },
+  {
+    "model": "gpt",
+    "arm": "I",
+    "level": "high",
+    "selection_readable": 150,
+    "schema_valid": 149,
+    "response_completed": 150,
+    "fully_conformant": 149
+  },
+  {
+    "model": "gpt",
+    "arm": "I",
+    "level": "low",
+    "selection_readable": 150,
+    "schema_valid": 149,
+    "response_completed": 150,
+    "fully_conformant": 149
+  }
+]

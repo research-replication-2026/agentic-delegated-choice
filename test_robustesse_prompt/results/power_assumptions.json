@@ -1,0 +1,17 @@
+{
+  "n_scenarios": 50,
+  "repetitions_per_task": 3,
+  "assigned_requests": 1800,
+  "alpha_planning": 0.008333333333333333,
+  "family": "Six pooled contrasts: three contrasts times two implementations; Bonferroni planning bounds Holm",
+  "bootstrap_draws": 20000,
+  "seed": 2026111002,
+  "task_caveat": "Task table uses same alpha for comparison; secondary task family has 12 tests and lower power.",
+  "limitations": [
+    "Cprime variance and effect are unknown; historical C-I is a planning proxy only.",
+    "NCT and shifted-bootstrap planning approximate the t49 component, not the full conservative bootstrap-t maximum test; achieved power may be lower.",
+    "ICC grid assumes zero between-arm covariance; positive pairing covariance increases power.",
+    "Repetitions do not increase the 50 independent scenario units.",
+    "No equivalence test is planned. Failure to reject Cprime-C does not establish equivalence."
+  ]
+}

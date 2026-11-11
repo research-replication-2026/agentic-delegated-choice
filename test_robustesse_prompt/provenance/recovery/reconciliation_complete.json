@@ -1,0 +1,8 @@
+{
+  "at_utc": "2026-11-10T21:03:23.453439+00:00",
+  "unique_wave1": 300,
+  "recovered_original": 289,
+  "retried": 11,
+  "canonical_sha256": "f0e7effcf9688be6d93148216e81cf5b79910dc701b4a46a34bb5206c5e6a232",
+  "retry_batch_id": "msgbatch_01BDGx37dDs6u3N5dVMS7Bnw"
+}
